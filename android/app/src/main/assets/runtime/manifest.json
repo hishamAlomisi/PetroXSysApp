@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "entry": "main.cjs",
+  "nodeMinimumMajor": 22,
+  "testedTarget": "node24",
+  "baileys": "6.7.24",
+  "baileysPatches": [
+    "phone-pairing-nonce-stage-v1",
+    "lid-device-routing-targeted-retry-v1",
+    "media-flush-before-upload-v1"
+  ],
+  "sha256": "5a0be320d8a8d7d812a54c38bad68440d369c1122223904e9e2c087c86433f77",
+  "bytes": 3410697,
+  "nativeJavascriptAddons": [],
+  "petroxFeatures": [
+    "reconnect-policy-v1"
+  ]
+}
